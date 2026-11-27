@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "DFA Simulator (GUI)", "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/main.py", "console": "integratedTerminal" },
+    { "name": "DFA Simulator (CLI: even_zeros)", "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/main.py", "console": "integratedTerminal",
+      "args": ["examples/even_zeros.json"] },
+    { "name": "Run tests", "type": "debugpy", "request": "launch",
+      "module": "unittest", "args": ["discover", "-s", "tests", "-v"],
+      "console": "integratedTerminal" }
+  ]
+}

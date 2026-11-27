@@ -1,0 +1,23 @@
+{
+  "name": "(ab)* — partial DFA (missing transitions = dead state)",
+  "states": [
+    "p0",
+    "p1"
+  ],
+  "alphabet": [
+    "a",
+    "b"
+  ],
+  "start": "p0",
+  "accepting": [
+    "p0"
+  ],
+  "transitions": {
+    "p0": {
+      "a": "p1"
+    },
+    "p1": {
+      "b": "p0"
+    }
+  }
+}
